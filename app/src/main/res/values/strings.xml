@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Nombre de la app -->
+    <string name="app_name">LayoutsDemo</string>
+
+    <!-- FRAME LAYOUT (MainActivity) -->
+    <string name="titulo_frame">Primera Activity - FrameLayout</string>
+    <string name="boton_frame">Ir a LinearLayout</string>
+
+    <!-- LINEAR LAYOUT (LinearActivity) -->
+    <string name="al_frame_layout">Ir al FrameLayout</string>
+    <string name="al_table_layout">Ir al TableLayout</string>
+    <string name="al_constraint_layout">Ir al ConstraintLayout</string>
+
+    <!-- TABLE LAYOUT (TableLayaout) -->
+    <string name="tercera_activity">Tercera Activity - TableLayout</string>
+    <string name="btn1">Botón 1</string>
+    <string name="btn2">Botón 2</string>
+    <string name="btn3">Botón 3</string>
+    <string name="btn4">Botón 4</string>
+    <string name="btn5">Botón 5</string>
+
+    <!-- CONSTRAINT LAYOUT (ConstraitActivity) -->
+    <string name="cuarta_activity_title">Cuarta Activity - ConstraintLayout</string>
+    <string name="btn_volver">Volver al LinearLayout</string>
+</resources>
